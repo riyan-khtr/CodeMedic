@@ -1,0 +1,6 @@
+{
+  "name": "CodeMedic",
+  "description": "CodeMedic – Smart Code Bug Detector & Auto Fixer. Detect errors, understand programming mistakes, verify fixes in an isolated sandbox, and learn with Teach Me mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
